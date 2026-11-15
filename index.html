@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>taikinakagawa — archive</title>
+    <title>taikinakagawa — draught</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,18 +14,18 @@
         </div>
 
         <nav class="site-nav">
-            <a href="#draughts" data-target="draughts">draughts</a>
-            <a href="#works" data-target="works" class="active">works</a>
+            <a href="#draught" data-target="draught">draught</a>
+            <a href="#work" data-target="work" class="active">work</a>
             <a href="about/">about</a>
             <a href="contact/">contact</a>
         </nav>
     </header>
 
-    <main id="works" class="archive-grid tab-content">
+    <main id="work" class="archive-grid tab-content">
         <article class="work-item">
-            <a href="works/work1/index.html">
+            <a href="work/work1/index.html">
                 <div class="thumbnail-wrapper">
-                    <img src="images/11.2025.jpg" alt="Project Title 1">
+                    <img src="image/11.2025.jpg" alt="Project 4">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">Sometimes Nothing</h2>
@@ -35,9 +35,9 @@
         </article>
 
         <article class="work-item">
-            <a href="works/work2/">
+            <a href="work/work2/">
                 <div class="thumbnail-wrapper">
-                    <img src="https://placehold.co" alt="Project Title 2">
+                    <img src="https://placehold.co" alt="Project 3">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">When Mountains</h2>
@@ -49,7 +49,7 @@
         <article class="work-item">
             <a href="work-detail.html">
                 <div class="thumbnail-wrapper">
-                    <img src="https://placehold.co" alt="Project Title 3">
+                    <img src="https://placehold.co" alt="Project 2">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">The Green Line</h2>
@@ -61,7 +61,7 @@
         <article class="work-item">
             <a href="work-detail.html">
                 <div class="thumbnail-wrapper">
-                    <img src="https://placehold.co" alt="Project Title 4">
+                    <img src="https://placehold.co" alt="Project 1">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">Games</h2>
@@ -73,11 +73,11 @@
 
     </main>
 
-    <section id="draughts" class="archive-grid tab-content" style="display: none;">
+    <section id="draught" class="archive-grid tab-content" style="display: none;">
         <article class="work-item">
-            <a href="draughts/draught1/">
+            <a href="draught/draught1/">
                 <div class="thumbnail-wrapper">
-                    <img src="images/11.2025.jpg" alt="Draught 1">
+                    <img src="image/11.2025.jpg" alt="Draught 4">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">Walk #01</h2>
@@ -87,9 +87,9 @@
         </article>
 
         <article class="work-item">
-            <a href="draughts/draught2/">
+            <a href="draught/draught2/">
                 <div class="thumbnail-wrapper">
-                    <img src="https://placehold.co?text=Draught+02" alt="Draught 2">
+                    <img src="https://placehold.co?text=Draught+02" alt="Draught 3">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">Proposal</h2>
@@ -100,7 +100,7 @@
                 <article class="work-item">
             <a href="work-detail.html">
                 <div class="thumbnail-wrapper">
-                    <img src="https://placehold.co" alt="Draught 3">
+                    <img src="https://placehold.co" alt="Draught 2">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">The Red Line</h2>
@@ -112,7 +112,7 @@
         <article class="work-item">
             <a href="work-detail.html">
                 <div class="thumbnail-wrapper">
-                    <img src="https://placehold.co" alt="Draught 4">
+                    <img src="https://placehold.co" alt="Draught 1">
                 </div>
                 <div class="work-meta">
                     <h2 class="work-title">Children's</h2>
@@ -154,7 +154,7 @@
             });
         });
 
-        if (window.location.hash === '#draughts') {
+        if (window.location.hash === '#draught') {
             const targetLink = document.querySelector('.site-nav a[data-target="draughts"]');
             if (targetLink) {
                 targetLink.click();
